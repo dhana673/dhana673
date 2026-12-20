@@ -12,10 +12,11 @@
 
 ### 🧑‍💻 About Me
 
+- 💼 Python Full Stack Developer with **2+ years of experience** building web apps, REST APIs, and AI-powered document systems
 - 🔭 Built **AI-powered insurance claim and medical-report extraction platforms** at Square Business Services
-- 🚀 Shipped **8 real-world applications**: payments, real-time WebSockets, and LLM/OCR pipelines
-- 🧠 Working with **Azure OpenAI, Azure Document Intelligence, and local LLMs (Ollama)**
-- 📍 Hyderabad, India
+- 🧠 Experienced with **Azure OpenAI, Azure Document Intelligence, OCR, and local LLMs (Ollama)**
+- ⚡ Real-time features (WebSockets), payment integrations, and cloud deployment on AWS and Docker
+- 📍 Hyderabad, India · **Open to new Backend / Full Stack opportunities**
 
 ---
 
@@ -53,6 +54,7 @@
 **AI, ML & OCR**
 
 ![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Azure Document Intelligence](https://img.shields.io/badge/Azure_Document_Intelligence-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
@@ -65,7 +67,11 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+
+**Payments**
+
 ![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white)
+![Cashfree](https://img.shields.io/badge/Cashfree-6933D3?style=flat-square)
 
 ---
 
@@ -78,7 +84,7 @@
 | **ID Rooms** | Hotel management backend with bookings, dynamic pricing, GST, and Razorpay | Django · DRF · PostgreSQL · AWS S3 · Docker |
 | **PG Pay Track** | Paying-guest property backend with automated rent billing, penalties, and push notifications | Django · DRF · Celery Beat · Razorpay · Firebase |
 
-> 🔒 Also built (company, private): **Tabulator**, an AI claim adjudication platform, and **MERI**, which extracts 100+ fields from medical reports using Azure OpenAI and OCR.
+> 🔒 Also built (company, private): **Tabulator**, an AI health-insurance claim adjudication platform, and **MERI**, which extracts 100+ fields from medical reports using Azure OpenAI and OCR.
 
 ---
 
