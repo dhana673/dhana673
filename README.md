@@ -1,69 +1,94 @@
-# Hi, I'm Dhanush Rentala 👋
+<h1 align="center">Hi 👋, I'm Dhanush Rentala</h1>
 
-**Python Full Stack Developer** · Hyderabad, India
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Python+Full+Stack+Developer;Django+%7C+FastAPI+%7C+React;AI-powered+Document+Pipelines;Open+to+Backend+%2F+Full+Stack+roles" alt="Typing intro" />
+</p>
 
-I build production backends and AI-powered document pipelines with Django, FastAPI, and React. I've shipped 8 real-world applications covering payments, real-time systems, and LLM-based data extraction. I'm currently open to **Backend / Full Stack Developer** roles.
-
----
-
-## 🚀 Featured Projects
-
-### Tabulator: Health-Insurance Claim Adjudication Platform
-**Stack:** FastAPI · React · SQLAlchemy · Alembic · Azure OpenAI · Azure Document Intelligence · Ollama · JWT
-- **Problem:** Manual review of hospital bills and claim documents is slow and error-prone.
-- **Solution:** Automated document intake, OCR, page classification (scikit-learn), and line-item bill extraction with Azure OpenAI vision, plus ICD-10 matching, tariff checks, and copay/deductible calculation.
-- **Impact:** Role-based workflows for 5 user roles, real-time edit locks for shared claims, and Locust load tests across every API endpoint.
-- 🔒 Company project (private)
-
-### MERI: Medical Examination & Lab Report Intelligence
-**Stack:** Flask · JavaScript · Azure OpenAI · Azure Document Intelligence · Ollama · JWT
-- **Problem:** Underwriters manually key data from medical exam and lab-report PDFs.
-- **Solution:** A hybrid extraction pipeline (layout analysis, vision LLM, and local LLMs) with rule-based cleanup and an LLM audit that flags missing or wrong values.
-- **Impact:** Extracts **100+ fields** per document, with a regression harness that scores extraction accuracy.
-- 🔒 Company project (private)
-
-### Kalase: Live Audio/Video Social & Gaming Platform
-**Stack:** Django · Channels · Redis · Celery · MySQL · Razorpay · Cashfree · Docker · AWS
-- **Problem:** Real-time social rooms need low-latency chat, presence, and in-app payments.
-- **Solution:** WebSocket consumers for chat, audio/video rooms, and gifting; a coin-based virtual economy; and Teen Patti and Ludo game modules.
-- **Impact:** JWT-based RBAC across 5 roles, async jobs with Celery, deployed on AWS with Docker, Gunicorn, and Daphne.
-
-### CV Extraction: Resume Parsing Platform
-**Stack:** FastAPI · React Native · pdfplumber · Tesseract OCR · spaCy · Ollama (Qwen2.5-VL)
-- **Problem:** Resumes come in messy multi-column, scanned, and image formats.
-- **Solution:** A layout-aware parser with OCR for scanned pages, spaCy NER for contact details, and a vision-LLM fallback when OCR confidence is low.
-- **Impact:** Converts PDF and image CVs (up to 20 MB) into structured JSON, with an editable review screen.
+<p align="center">
+  <a href="mailto:dhanushrentala673@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
 ---
 
-## 🛠️ Technical Skills
+### 🧑‍💻 About Me
 
-**Languages:** Python · JavaScript · SQL
-
-**Backend:** Django · DRF · FastAPI · Flask · Django Channels · Celery · APScheduler · SQLAlchemy · Alembic
-
-**Frontend & Mobile:** React.js · React Native (Android) · HTML5 · CSS3
-
-**Databases:** MySQL · PostgreSQL · SQLite · Redis
-
-**AI, ML & OCR:** Azure OpenAI · Azure Document Intelligence · Ollama (Mistral, Llama 3, Qwen2.5-VL) · scikit-learn · sentence-transformers · spaCy · Tesseract · RapidOCR
-
-**Cloud & DevOps:** AWS (EC2, S3) · Docker · Gunicorn · Uvicorn · Daphne · Git · GitHub
-
-**Auth & Payments:** JWT · OTP Auth · RBAC · Razorpay · Cashfree
-
-**Testing & Tools:** Postman · Locust · Selenium · pywinauto · Figma
+- 🔭 Built **AI-powered insurance claim and medical-report extraction platforms** at Square Business Services
+- 🚀 Shipped **8 real-world applications**: payments, real-time WebSockets, and LLM/OCR pipelines
+- 🧠 Working with **Azure OpenAI, Azure Document Intelligence, and local LLMs (Ollama)**
+- 📍 Hyderabad, India
 
 ---
 
-## 💼 Experience
+### 🛠️ Tech Stack
 
-- **Python Full Stack Developer @ Square Business Services** *(Jun 2026 – Present)*: Building AI-powered insurance claim adjudication and medical-report extraction platforms with Azure OpenAI, OCR, and local LLMs.
-- **Python Backend Developer @ PS Software Solutions** *(Nov 2025 – Jun 2026)*: Delivered 4 production Django backends with real-time WebSockets, Razorpay and Cashfree payment integration with signature verification, and Celery-scheduled billing.
-- **Mobile App Developer Intern @ Ekhie Digital** *(May 2025 – Oct 2025)*: Fully automated a twice-daily manual reporting task (VPN, portal login, report download, email) with fault-tolerant retries and a React Native control app.
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Backend**
+
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+
+**Frontend & Mobile**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Databases**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+**AI, ML & OCR**
+
+![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
+![Tesseract](https://img.shields.io/badge/Tesseract_OCR-5A5A5A?style=flat-square)
+
+**Cloud, DevOps & Testing**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white)
 
 ---
 
-## 📫 Connect
+### 🚀 Featured Projects
 
-[Email](mailto:dhanushrentala673@gmail.com)
+| Project | What it does | Stack |
+|---|---|---|
+| **Kalase** | Live audio/video social platform with real-time chat, gifting, a coin economy, and games | Django · Channels · Redis · Celery · Docker · AWS |
+| **CV Extraction** | Turns PDF and scanned CVs into structured JSON using OCR, NER, and a vision-LLM fallback | FastAPI · React Native · Tesseract · spaCy · Ollama |
+| **ID Rooms** | Hotel management backend with bookings, dynamic pricing, GST, and Razorpay | Django · DRF · PostgreSQL · AWS S3 · Docker |
+| **PG Pay Track** | Paying-guest property backend with automated rent billing, penalties, and push notifications | Django · DRF · Celery Beat · Razorpay · Firebase |
+
+> 🔒 Also built (company, private): **Tabulator**, an AI claim adjudication platform, and **MERI**, which extracts 100+ fields from medical reports using Azure OpenAI and OCR.
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dhana673&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhana673&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=dhana673&theme=tokyonight&hide_border=true" />
+</p>
