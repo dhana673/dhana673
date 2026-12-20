@@ -75,26 +75,19 @@
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Projects
 
 | Project | What it does | Stack |
 |---|---|---|
+| **Tabulator** 🔒 | AI health-insurance claim adjudication platform: OCR, bill line-item extraction, ICD-10 matching, and role-based review workflows | FastAPI · React · Azure OpenAI · Azure Document Intelligence · Ollama |
+| **MERI** 🔒 | Extracts and structures 100+ fields from medical examination and lab-report PDFs for insurance underwriting | Flask · JavaScript · Azure OpenAI · Azure Document Intelligence · Ollama |
 | **Kalase** | Live audio/video social platform with real-time chat, gifting, a coin economy, and games | Django · Channels · Redis · Celery · Docker · AWS |
-| **CV Extraction** | Turns PDF and scanned CVs into structured JSON using OCR, NER, and a vision-LLM fallback | FastAPI · React Native · Tesseract · spaCy · Ollama |
-| **ID Rooms** | Hotel management backend with bookings, dynamic pricing, GST, and Razorpay | Django · DRF · PostgreSQL · AWS S3 · Docker |
 | **PG Pay Track** | Paying-guest property backend with automated rent billing, penalties, and push notifications | Django · DRF · Celery Beat · Razorpay · Firebase |
+| **ID Rooms** | Hotel management backend with bookings, dynamic pricing, GST, and Razorpay | Django · DRF · PostgreSQL · AWS S3 · Docker |
+| **ID Track** | Multi-role hotel CRM with guest ID tracking, booking workflows, subscriptions, and revenue dashboard | Django · DRF · Celery · Cashfree · MySQL |
+| **CDR Report Mail Automation** | Automates a twice-daily report download and email with VPN control, retries, and a mobile app for manual runs | FastAPI · React Native · Selenium · APScheduler · SQLite |
+| **CV Extraction** | Turns PDF and scanned CVs into structured JSON using OCR, NER, and a vision-LLM fallback | FastAPI · React Native · Tesseract · spaCy · Ollama |
+| **Library Management System** | Object-oriented CLI system for books and DVDs with borrowing and overdue fines | Python · OOP |
+| **Online Marketplace** | CLI marketplace with seller storefronts, product search, and reviews | Python · OOP |
 
-> 🔒 Also built (company, private): **Tabulator**, an AI health-insurance claim adjudication platform, and **MERI**, which extracts 100+ fields from medical reports using Azure OpenAI and OCR.
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dhana673&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhana673&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=dhana673&theme=tokyonight&hide_border=true" />
-</p>
+> 🔒 = company project (private repository)
